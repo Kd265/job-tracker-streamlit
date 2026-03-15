@@ -1,3 +1,12 @@
-streamlit
-pandas
-plotly
+# --- DATA HANDLING ---
+pandas             # For cleaning, filtering, and organizing job data into tables
+
+# --- API & NETWORKING ---
+requests           # To connect to the Adzuna API and fetch live job listings
+
+# --- VISUALIZATION & UI ---
+matplotlib         # For basic charts and graphs (used in our first script)
+plotly             # For interactive, "hoverable" charts in our dashboard
+streamlit          # To turn our Python script into a live web application
+
+pip install -r requirements.txt
